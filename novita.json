@@ -1,0 +1,189 @@
+{
+ "versione": "0.29.1",
+ "storia": [
+  {
+   "v": "0.29.1",
+   "data": "29.12.2026",
+   "it": [
+    "Lo Stregone dei ghiacci non sembra più un arciere: gesto, fiocco di neve e suono nuovi",
+    "Sfida dei maghi: i nomi degli avversari si leggono interi, anche in inglese",
+    "Insieme in Wi-Fi: con un telefono lento il mondo non arriva più in ritardo",
+    "Insieme, la scelta della strada di Volpe e Arciere si chiude al primo tocco e aspetta la conferma",
+    "Se due giochi hanno versioni diverse, adesso c'è scritto chi deve aggiornare",
+    "Si gioca ancora con chi ha la 0.29.0, ma è meglio aggiornare tutti"
+   ],
+   "en": [
+    "The Ice Warlock no longer looks like an archer: new gesture, snowflake and sound",
+    "Mage Challenge: opponents' names are shown in full, and in English",
+    "Together over Wi-Fi: with a slow phone the world no longer arrives late",
+    "Together, choosing the path of Fox and Archer closes at the first tap and waits for confirmation",
+    "If two games have different versions, it now says who needs to update",
+    "You can still play with someone on 0.29.0, but it is better if everyone updates"
+   ]
+  },
+  {
+   "v": "0.29.0",
+   "data": "29.12.2026",
+   "it": [
+    "Schermata iniziale nuova: un albero che cresce con quello che fai",
+    "Volpe e Arciere ridisegnati, con pose vere e mosse proprie: code di fuoco per una, frecce piantate che scoppiano per l'altro",
+    "Il Grifone alla fine si inginocchia: scegli tu se spezzarlo o salvarlo, e la scelta resta",
+    "Il mondo si dipinge mentre cammini, e il primo minuto spiega meglio cosa fare",
+    "In combattimento lo schermo è molto più pulito: meno scritte, i colpi in arrivo si vedono meglio",
+    "Capi ridisegnati, visti anche di spalle",
+    "Scacchi: presa al varco in tutti i modi, e se cade la linea la partita si salva",
+    "Ancora poco provata su telefoni veri: se qualcosa non va, diteci cosa stavate facendo"
+   ],
+   "en": [
+    "New title screen: a tree that grows with what you do",
+    "Fox and Archer redrawn, with real poses and moves of their own: tails of fire for one, planted arrows that blow up for the other",
+    "The Griffin kneels at the end: you choose to break it or save it, and the choice stays",
+    "The world paints itself as you walk, and the first minute explains better what to do",
+    "Much cleaner screen in combat: fewer texts, incoming attacks are easier to see",
+    "Bosses redrawn, from behind too",
+    "Chess: en passant in every mode, and if the connection drops the game is saved",
+    "Not tested much on real phones yet: if something goes wrong, tell us what you were doing"
+   ]
+  },
+  {
+   "v": "0.28.0",
+   "data": "28.12.2026",
+   "it": [
+    "Mappa nuova, dipinta ad acquerello: si colora dove sei stato, dice cosa resta da fare e ci metti un segnalino",
+    "Una partita nuova comincia con otto eroi, tre consigliati. Aiuti brevi, primo giorno più lungo, un mini boss facile",
+    "Dungeon rifatti: stanze curate in ordine casuale, leve, specchi, dardi e lastre che cedono",
+    "Quattro nemici solo nei dungeon, guardiani in squadra e una stanza segreta dietro la crepa nel muro",
+    "Capi: ogni terza fase ha una mossa firma. Salire di livello non rende più i dungeon ingiusti",
+    "Potere con un limite: doni fino a 5 punti, difesa, eco e cure con un tetto. I punti in più si riscelgono",
+    "Se il gioco si chiude in una rivincita, contro il Drago o in un assedio, riprendi da prima dello scontro",
+    "Icone e scritte più nitide, Zaino, Eroe e Guida più ordinati, opzioni per scosse, lampi e scritte grandi",
+    "Battaglia: 12 carte nuove, al massimo tre tratti a testa, legami più frequenti",
+    "Suoni nuovi: vento, schivata, rune e un colpo diverso per ogni materiale"
+   ],
+   "en": [
+    "New watercolor map: it fills with color where you have been, shows what is left to do and takes your marker",
+    "A new game starts with eight heroes, three recommended. Short tips, a longer first day, an easy mini boss",
+    "Dungeons remade: handmade rooms in random order, levers, mirrors, darts and crumbling slabs",
+    "Four enemies found only in dungeons, guardians that fight as a team and a secret room behind the crack in the wall",
+    "Bosses: every third phase has a signature move. Levelling up no longer makes dungeons unfair",
+    "Power has a limit: gifts up to 5 points, with caps on defense, echo and healing. Extra points can be chosen again",
+    "If the game closes during a rematch, the Dragon fight or a siege, you resume from before the fight",
+    "Sharper icons and text, tidier Backpack, Hero and Guide, options for shake, flashes and large text",
+    "Battle: 12 new cards, three traits each at most, more frequent bonds",
+    "New sounds: wind, dodge, runes and a different hit for each material"
+   ]
+  },
+  {
+   "v": "0.27.0",
+   "data": "28.12.2026",
+   "it": [
+    "Terre corrotte: dal livello 15, ogni pochi giorni una terra cambia regole, nemici e premi. Purifica tre cuori neri e batti il campione",
+    "Maestrie: dal livello 16 un punto a ogni livello, da spendere in tre rami. Quindici voci e tre doni da maestro",
+    "Assedi al villaggio: suona il corno all'altare e difendi mura e fuoco da ondate sempre più forti, anche in quattro"
+   ],
+   "en": [
+    "Corrupted lands: from level 15, every few days a land changes its rules, enemies and rewards. Purify three black hearts and beat the champion",
+    "Masteries: from level 16 one point per level, to spend in three branches. Fifteen entries and three master's gifts",
+    "Village sieges: blow the horn at the altar and defend walls and fire from stronger and stronger waves, up to four players"
+   ]
+  },
+  {
+   "v": "0.26.0",
+   "data": "28.12.2026",
+   "it": [
+    "Dungeon rifatti: pavimenti, muri e arredi diversi in ogni terra, e una mappa che dice dove andare",
+    "Sei tipi di stanza nei dungeon: scontro, tesoro, trappole, sosta, enigma e guardiano forte. Prima del capo si riposa sempre",
+    "Un pericolo per ogni terra, sempre annunciato: radici, crepe di fuoco, ghiaccio scivoloso e pozze velenose",
+    "Villaggio: mura, recinti, lampioni e un fabbro che tempra e forgia armi uniche",
+    "Dopo il finale: rivincite con i capi e Profondità senza fine",
+    "Dieci materiali nuovi, quattro set di armature, reliquie più rare. Le leggendarie evolvono con una condizione",
+    "L'armatura si vede addosso, e nuovi movimenti per attaccare, tagliare e scavare",
+    "Battaglia: nove tratti e 23 legami nuovi, attacchi più puliti e scheda del personaggio rifatta",
+    "Scacchi: dopo ogni mossa leggi che cosa ha fatto e quali pezzi minaccia",
+    "Dormi davvero nella tenda, e il sogno appare in una nuvola",
+    "Mappa da ingrandire e spostare, bussola sulla mappa, caccia maestra",
+    "Tieni premuta una mossa per leggere che cosa fa",
+    "Menu con meno tasti e più veloce, con il tasto per aggiornare"
+   ],
+   "en": [
+    "Dungeons redone: different floors, walls and furnishings in every land, and a map that tells you where to go",
+    "Six kinds of dungeon room: fight, treasure, traps, rest, puzzle and strong guardian. There is always a rest before the boss",
+    "A hazard for every land, always announced: roots, fire cracks, slippery ice and poison pools",
+    "Village: walls, fences, lamps and a blacksmith who tempers and forges unique weapons",
+    "After the ending: boss rematches and the endless Depths",
+    "Ten new materials, four armour sets, rarer relics. Legendary ones evolve through a condition",
+    "Your armour shows on you, and new movements for attacking, chopping and mining",
+    "Battle: nine new traits and 23 bonds, cleaner attacks and a redrawn character card",
+    "Chess: after every move you read what it did and which pieces it threatens",
+    "You really sleep in the tent, and the dream appears in a cloud",
+    "Map you can zoom and move, compass on the map, master hunt",
+    "Hold a move to read what it does",
+    "Menu with fewer buttons and faster, with an update button"
+   ]
+  },
+  {
+   "v": "0.25.0",
+   "data": "28.12.2026",
+   "it": [
+    "Personaggi, capi e nemici ridisegnati a inchiostro e acquerello, con nuovi movimenti",
+    "Mondo, terreni, campo di battaglia e menu ridisegnati a mano",
+    "Nuove forme a tre stelle per i personaggi",
+    "Oggetti, razze e maghi con disegni nuovi",
+    "Il colpo pesante si sente: contraccolpo, lampo rosso e schizzi d'inchiostro",
+    "Nuova icona: la runa stretta dalla volpe",
+    "Il gioco si può mettere tutto in inglese",
+    "Sopravvivenza fino a 4 giocatori sulla stessa rete",
+    "Entri nel mondo di un amico con il tuo personaggio, e ciò che guadagni torna con te",
+    "Il gioco avvisa quando esce un aggiornamento",
+    "Tolte le tinte dei personaggi: più avanti arriveranno le skin"
+   ],
+   "en": [
+    "Characters, bosses and enemies redrawn in ink and watercolor, with new movements",
+    "World, terrains, battlefield and menu redrawn by hand",
+    "New three-star forms for the characters",
+    "New drawings for items, races and mages",
+    "Heavy hits feel heavy: knockback, red flash and ink splashes",
+    "New icon: the rune held by the fox",
+    "The whole game can be played in English",
+    "Survival for up to 4 players on the same network",
+    "Enter a friend's world with your own character, and what you earn comes back with you",
+    "The game tells you when an update is out",
+    "Character tints removed: skins will come later"
+   ]
+  },
+  {
+   "v": "0.24.0",
+   "data": "27.12.2026",
+   "it": [
+    "Nuova atmosfera nel menu, negli scacchi e in Sopravvivenza"
+   ],
+   "en": [
+    "New atmosphere in the menu, in chess and in Survival"
+   ]
+  },
+  {
+   "v": "0.23.0",
+   "data": "27.12.2026",
+   "it": [
+    "Prima versione per computer Windows",
+    "Grafica leggera per telefoni e computer lenti"
+   ],
+   "en": [
+    "First version for Windows computers",
+    "Light graphics for slow phones and computers"
+   ]
+  },
+  {
+   "v": "0.22.0",
+   "data": "27.12.2026",
+   "it": [
+    "Mappa che ricorda dove sei passato",
+    "Cacce, rivali e luoghi segreti"
+   ],
+   "en": [
+    "A map that remembers where you have been",
+    "Hunts, rivals and secret places"
+   ]
+  }
+ ]
+}
